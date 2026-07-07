@@ -1,0 +1,11 @@
+{
+  "name": "pi-pin-message",
+  "version": "0.1.0",
+  "description": "Pin important Pi feed messages above the editor.",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "pin", "coding-agent"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions/pin-message.ts"]
+  }
+}
